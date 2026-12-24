@@ -1,0 +1,962 @@
+[
+ {
+  "fabric": "00",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.8928262790044149,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.8307609955469767,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.7946248650550842,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.7026793360710144,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.6649792194366455,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.6304482022921244,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 1000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.20735070606072745,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 1000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.5456229050954183,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.8682965040206909,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.8640161156654358,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.8367699583371481,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.8168909748395284,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.7917850017547607,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.6235337853431702,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 10000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.0795571468770504,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 10000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.5566530823707581,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.8446722030639648,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.8474297126134237,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.811828633149465,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.7914145787556967,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.8093591729799906,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.7201712131500244,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 100000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.08898217976093292,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "00",
+  "phi": 100000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.7993579705556234,
+  "defect_tiles": 7
+ },
+ {
+  "fabric": "01",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.9432074427604675,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.9433503150939941,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.8940338492393494,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.8553097049395243,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.8582792480786642,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.824552059173584,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 1000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.5501313010851542,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 1000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.6420952876408895,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.9701382517814636,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.9663924972216288,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.9638476967811584,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.943112830320994,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.8977911671002706,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.876896063486735,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 10000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.6833719412485758,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 10000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.6206672787666321,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.9750308990478516,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.9743860165278116,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.9714434544245402,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.9626660545667013,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.9585418502489725,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.9190068046251932,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 100000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.8073524832725525,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "01",
+  "phi": 100000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.6261237064997355,
+  "defect_tiles": 52
+ },
+ {
+  "fabric": "02",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.8829975922902426,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.8866005539894104,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.8635973731676737,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.8363608519236246,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.7963801821072897,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.7595296700795492,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 1000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.6831456621487936,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 1000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.63824991385142,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.9349856376647949,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.9351029197374979,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.9202439785003662,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.9212958812713623,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.8882425824801127,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.8511464993158976,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 10000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.781950056552887,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 10000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.6246957778930664,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.923161506652832,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.9367266297340393,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.9230002164840698,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.9335158665974935,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.9087900122006735,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.8941656351089478,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 100000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.6453385154406229,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "02",
+  "phi": 100000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.7088391383488973,
+  "defect_tiles": 32
+ },
+ {
+  "fabric": "03",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.654515544573466,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.6657829085985819,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.5934969981511434,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.5704565246899923,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.5680935382843018,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.5391994118690491,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 1000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.5629402995109558,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 1000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.5381563603878021,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.7021465102831522,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.6856436928113302,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.7052250703175863,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.7755147020022074,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.7276296019554138,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.6605221827824911,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 10000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.6027098894119263,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 10000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.6408409674962362,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.6884997487068176,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.7239340742429098,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.742051382859548,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.8123157421747843,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.8256438970565796,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.7607629100481669,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 100000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.632703959941864,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "03",
+  "phi": 100000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.7060746749242147,
+  "defect_tiles": 127
+ },
+ {
+  "fabric": "04",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.7348214586575826,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.7479600509007772,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.6737200021743774,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.5721516807874044,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.4113075037797292,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 1000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.4052775700887044,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 1000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.5043564736843109,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 1000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.49379027883211773,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.8431942065556844,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.8990401824315389,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.8582690159479777,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.7745415369669596,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.6562111179033915,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 10000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.5365529855092367,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 10000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.5906563699245453,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 10000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.5613088806470236,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 16,
+  "auroc": 0.8467070460319519,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 32,
+  "auroc": 0.8631648818651835,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 64,
+  "auroc": 0.910685141881307,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 128,
+  "auroc": 0.8392387827237447,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 256,
+  "auroc": 0.7856333057085673,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 100000.0,
+  "order": "task",
+  "patterns": 512,
+  "auroc": 0.7830885251363119,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 100000.0,
+  "order": "variance",
+  "patterns": 128,
+  "auroc": 0.7336597243944804,
+  "defect_tiles": 9
+ },
+ {
+  "fabric": "04",
+  "phi": 100000.0,
+  "order": "random",
+  "patterns": 128,
+  "auroc": 0.5727048913637797,
+  "defect_tiles": 9
+ }
+]

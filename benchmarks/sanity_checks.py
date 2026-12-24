@@ -181,7 +181,7 @@ def run_sanity_checks(
     flux_results = []
     print("  [3A] Photon Flux Degradation Sweep:")
     for flux in flux_levels:
-        fwd.noise_model.mean_photon_count = flux
+        fwd.mean_photon_count = flux          # the value forward_sample() reads
         with torch.no_grad():
             y_flux, _ = fwd.forward_sample(images, torch.zeros(B, 11, device=dev))
             rec_flux, _ = model(y_flux, optical_params=None)
@@ -198,7 +198,7 @@ def run_sanity_checks(
     # 3B: Optical Defocus Sweep (a_4 from 0.0 to 3.0 waves)
     defocus_levels = [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0]
     defocus_results = []
-    fwd.noise_model.mean_photon_count = 10.0 # reset to nominal flux
+    fwd.mean_photon_count = 10.0 # reset to nominal flux
     print("\n  [3B] Optical Defocus Degradation Sweep (Blind Evaluation, No Defocus Oracle):")
     for d in defocus_levels:
         z = torch.zeros(B, 11, device=dev)

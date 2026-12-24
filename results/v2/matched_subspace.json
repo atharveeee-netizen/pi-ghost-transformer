@@ -1,0 +1,2698 @@
+{
+ "read_noise": 250.0,
+ "results": [
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.8288266062736511,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.8928262790044149,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.8307609955469767,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.7946248650550842,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.7026793360710144,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.6649792194366455,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.6304482022921244,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.4914186994234721,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.5657077034314474,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.6011030077934265,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.5944766799608866,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.5094456076622009,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.4483681122461955,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.37090998888015747,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.6109807888666788,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.705889622370402,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.6808659434318542,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.6272790829340616,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.5776433249314626,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.5567354162534078,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.5100629727045695,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.9083837668100992,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.8682965040206909,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.8640161156654358,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.8367699583371481,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.8168909748395284,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.7917850017547607,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.6235337853431702,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.5272256036599478,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.500637928644816,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.5625386039415995,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.6574062705039978,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.5848870078722636,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.570687731107076,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.5746799906094869,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.9165329138437907,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.8829073508580526,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.8706013162930807,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.8246285518010458,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.7943779031435648,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.7613285581270853,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.7314894994099935,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.9028275012969971,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.8446722030639648,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.8474297126134237,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.811828633149465,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.7914145787556967,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.8093591729799906,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.7201712131500244,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.7076182166735331,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.7670494318008423,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.7954891721407572,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.7497633496920267,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.652961254119873,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.6278552711009979,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.5168950955073038,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.9059966206550598,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.8397333025932312,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.8313783605893453,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.8165617187817892,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.7894801696141561,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.7551549673080444,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "00",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.7558957934379578,
+   "defect_tiles": 7
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.9508650104204813,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.9432074427604675,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.9433503150939941,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.8940338492393494,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.8553097049395243,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.8582792480786642,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.824552059173584,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.4997103710969289,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.48582406838734943,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.4794987539450328,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.5056263407071432,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.48905235528945923,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.4934391478697459,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.48836501439412433,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.9183773597081503,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.919555127620697,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.9126120011011759,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.9125501910845438,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.9124922752380371,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.8956325252850851,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.88253786166509,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.979436973730723,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.9701382517814636,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.9663924972216288,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.9638476967811584,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.943112830320994,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.8977911671002706,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.876896063486735,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.8189759055773417,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.7964473366737366,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.7625463207562765,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.7101791699727377,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.6728413701057434,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.638963540395101,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.5905738274256388,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.9735596179962158,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.9645698269208273,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.9708256125450134,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.9655120372772217,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.9667825102806091,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.9587272008260092,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.9472737113634745,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.982082188129425,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.9750308990478516,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.9743860165278116,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.9714434544245402,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.9626660545667013,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.9585418502489725,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.9190068046251932,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.9331904649734497,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.9211075107256571,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.9224397738774618,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.9225401679674784,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.9231155514717102,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.9152610500653585,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.8840631643931071,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.981194019317627,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.9758456945419312,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.9800973137219747,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.9708835283915201,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.9620366096496582,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.9552556475003561,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "01",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.9426977038383484,
+   "defect_tiles": 52
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.8415435155232748,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.8829975922902426,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.8866005539894104,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.8635973731676737,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.8363608519236246,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.7963801821072897,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.7595296700795492,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.508562038342158,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.49233593543370563,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.4646962285041809,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.4812008837858836,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.46678174535433453,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.4800683259963989,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.5083751082420349,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.8055030107498169,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.8089960018793741,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.8156301379203796,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.826878825823466,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.8367713689804077,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.8216044902801514,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.8059061964352926,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.8989891211191813,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.9349856376647949,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.9351029197374979,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.9202439785003662,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.9212958812713623,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.8882425824801127,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.8511464993158976,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.5713735918203989,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.5491217871507009,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.578707774480184,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.6012967824935913,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.571637491385142,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.542403390010198,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.5723375479380289,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.908724049727122,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.9379617969195048,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.9402196208635966,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.927974005540212,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.9363124569257101,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.9189904530843099,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.8948693672815958,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.9235720038414001,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.923161506652832,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.9367266297340393,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.9230002164840698,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.9335158665974935,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.9087900122006735,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.8941656351089478,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.8055360118548075,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.860525886217753,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.8656829198201498,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.8640628655751547,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.8589975039164225,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.8413236141204834,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.8254127105077108,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.9219666322072347,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.9255036115646362,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.9386545419692993,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.9249501427014669,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.9331713318824768,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.9106006622314453,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "02",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.8800580302874247,
+   "defect_tiles": 32
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.6673885583877563,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.654515544573466,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.6657829085985819,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.5934969981511434,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.5704565246899923,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.5680935382843018,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.5391994118690491,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.4968152443567912,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.48358949025472003,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.4864189724127452,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.5030899246533712,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.5007977684338888,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.4956546326478322,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.4986826181411743,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.537949005762736,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.5610261559486389,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.5730799039204916,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.5655725598335266,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.5651907324790955,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.5680056810379028,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.5835760831832886,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.5905309716860453,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.7021465102831522,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.6856436928113302,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.7052250703175863,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.7755147020022074,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.7276296019554138,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.6605221827824911,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.5055591066678365,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.4982502261797587,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.5172727704048157,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.5181388060251871,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.509393701950709,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.5207255482673645,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.5462604761123657,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.6178245147069296,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.6917325258255005,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.694830040136973,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.7338802417119344,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.8169126907984415,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.8283874193827311,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.7862144112586975,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.5860844254493713,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.6884997487068176,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.7239340742429098,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.742051382859548,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.8123157421747843,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.8256438970565796,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.7607629100481669,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.600594719250997,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.5762482285499573,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.5809880892435709,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.5829894542694092,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.5993696252504984,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.6171202858289083,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.6339922944704691,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.5847721099853516,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.6830392678578695,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.7112683852513632,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.7316980957984924,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.8167154788970947,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.843917985757192,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "03",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.8044998645782471,
+   "defect_tiles": 127
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.8746715386708578,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.7348214586575826,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.7479600509007772,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.6737200021743774,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.5721516807874044,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.4113075037797292,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.4052775700887044,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.4965563118457794,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.5181312759717306,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.4539595643679301,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.4728238383928935,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.5195142924785614,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.49885210394859314,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.5553895930449168,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 8,
+   "auroc": 0.5824413100878397,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 16,
+   "auroc": 0.5810582637786865,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 32,
+   "auroc": 0.5234973629315695,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 64,
+   "auroc": 0.5290847222010294,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 128,
+   "auroc": 0.5750283499558767,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 256,
+   "auroc": 0.6588388284047445,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": 512,
+   "auroc": 0.5502171317736307,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.8689735333124796,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.8431942065556844,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.8990401824315389,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.8582690159479777,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.7745415369669596,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.6562111179033915,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.5365529855092367,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.5868669350941976,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.5704090893268585,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.5603960951169332,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.5420020421346029,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.43985284368197125,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.4750090042750041,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.5090863804022471,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 8,
+   "auroc": 0.8454070289929708,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 16,
+   "auroc": 0.7962824702262878,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 32,
+   "auroc": 0.8466793894767761,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 64,
+   "auroc": 0.9128703077634176,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 128,
+   "auroc": 0.8480623960494995,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 256,
+   "auroc": 0.803999662399292,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": 512,
+   "auroc": 0.7752053737640381,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.8631925384203593,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.8467070460319519,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.8631648818651835,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.910685141881307,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.8392387827237447,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.7856333057085673,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.7830885251363119,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.6560727953910828,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.6211379369099935,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.658174971739451,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.7095123330752054,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.6853649814923605,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.6963460644086202,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.6397809386253357,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 8,
+   "auroc": 0.8574115633964539,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 16,
+   "auroc": 0.8426963289578756,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 32,
+   "auroc": 0.8809780677159628,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 64,
+   "auroc": 0.9162448445955912,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 128,
+   "auroc": 0.8714629411697388,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 256,
+   "auroc": 0.817553182442983,
+   "defect_tiles": 9
+  },
+  {
+   "fabric": "04",
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": 512,
+   "auroc": 0.7699499328931173,
+   "defect_tiles": 9
+  }
+ ],
+ "picked": [
+  {
+   "sensor": "spi",
+   "phi": 1000.0,
+   "features": [
+    8,
+    8,
+    8,
+    8,
+    16
+   ],
+   "auroc": [
+    0.8288266062736511,
+    0.9508650104204813,
+    0.8415435155232748,
+    0.6673885583877563,
+    0.7348214586575826
+   ],
+   "mean": 0.8046890298525492
+  },
+  {
+   "sensor": "spi",
+   "phi": 10000.0,
+   "features": [
+    32,
+    32,
+    32,
+    32,
+    16
+   ],
+   "auroc": [
+    0.8640161156654358,
+    0.9663924972216288,
+    0.9351029197374979,
+    0.6856436928113302,
+    0.8431942065556844
+   ],
+   "mean": 0.8588698863983154
+  },
+  {
+   "sensor": "spi",
+   "phi": 100000.0,
+   "features": [
+    128,
+    64,
+    64,
+    8,
+    256
+   ],
+   "auroc": [
+    0.7914145787556967,
+    0.9714434544245402,
+    0.9230002164840698,
+    0.5860844254493713,
+    0.7856333057085673
+   ],
+   "mean": 0.8115151961644491
+  },
+  {
+   "sensor": "cam_flood",
+   "phi": 1000.0,
+   "features": [
+    512,
+    16,
+    64,
+    16,
+    64
+   ],
+   "auroc": [
+    0.37090998888015747,
+    0.48582406838734943,
+    0.4812008837858836,
+    0.48358949025472003,
+    0.4728238383928935
+   ],
+   "mean": 0.4588696539402008
+  },
+  {
+   "sensor": "cam_flood",
+   "phi": 10000.0,
+   "features": [
+    8,
+    64,
+    8,
+    64,
+    64
+   ],
+   "auroc": [
+    0.5272256036599478,
+    0.7101791699727377,
+    0.5713735918203989,
+    0.5181388060251871,
+    0.5420020421346029
+   ],
+   "mean": 0.5737838427225749
+  },
+  {
+   "sensor": "cam_flood",
+   "phi": 100000.0,
+   "features": [
+    64,
+    64,
+    64,
+    64,
+    32
+   ],
+   "auroc": [
+    0.7497633496920267,
+    0.9225401679674784,
+    0.8640628655751547,
+    0.5829894542694092,
+    0.658174971739451
+   ],
+   "mean": 0.755506161848704
+  },
+  {
+   "sensor": "cam_line",
+   "phi": 1000.0,
+   "features": [
+    256,
+    16,
+    16,
+    16,
+    16
+   ],
+   "auroc": [
+    0.5567354162534078,
+    0.919555127620697,
+    0.8089960018793741,
+    0.5610261559486389,
+    0.5810582637786865
+   ],
+   "mean": 0.6854741930961609
+  },
+  {
+   "sensor": "cam_line",
+   "phi": 10000.0,
+   "features": [
+    128,
+    64,
+    64,
+    8,
+    128
+   ],
+   "auroc": [
+    0.7943779031435648,
+    0.9655120372772217,
+    0.927974005540212,
+    0.6178245147069296,
+    0.8480623960494995
+   ],
+   "mean": 0.8307501713434856
+  },
+  {
+   "sensor": "cam_line",
+   "phi": 100000.0,
+   "features": [
+    128,
+    128,
+    128,
+    8,
+    128
+   ],
+   "auroc": [
+    0.7894801696141561,
+    0.9620366096496582,
+    0.9331713318824768,
+    0.5847721099853516,
+    0.8714629411697388
+   ],
+   "mean": 0.8281846324602764
+  }
+ ]
+}

@@ -38,7 +38,7 @@ class TestSelectiveInspection(unittest.TestCase):
 
         # Defocused measurements (defocus coefficient a4 = 2.5)
         opt_shifted = torch.zeros(4, 11, device=self.device)
-        opt_shifted[:, 4] = 2.5
+        opt_shifted[:, 3] = 2.5               # Noll 4 = defocus = array index 3
         y_shifted, _ = self.fwd.forward_sample(x, opt_shifted)
 
         # Residuals evaluated blindly against nominal model using same x

@@ -1,0 +1,50 @@
+{
+ "args": {
+  "hold": "01",
+  "sensor": "cam_flood",
+  "phis": "1e3,1e4,1e5",
+  "read_noise": 250.0,
+  "patterns": 512,
+  "steps": 700,
+  "lam": 0.0,
+  "max_normal": 1200,
+  "batch": 32,
+  "seed": 0,
+  "threads": 1,
+  "data": "data/aitex",
+  "out": "results/v2"
+ },
+ "summary": {
+  "1000": {
+   "auroc": [
+    0.5649198889732361
+   ],
+   "chi2": [
+    0.5642628073692322
+   ],
+   "nmse_prior": 1.0031391382217407,
+   "nmse_refined": null
+  },
+  "10000": {
+   "auroc": [
+    0.59745192527771
+   ],
+   "chi2": [
+    0.5855288505554199
+   ],
+   "nmse_prior": 1.1796067953109741,
+   "nmse_refined": null
+  },
+  "100000": {
+   "auroc": [
+    0.9374038577079773
+   ],
+   "chi2": [
+    0.8997756242752075
+   ],
+   "nmse_prior": 1.103592038154602,
+   "nmse_refined": null
+  }
+ },
+ "seconds": 336.0682303905487
+}
