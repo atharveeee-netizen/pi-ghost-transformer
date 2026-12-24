@@ -95,8 +95,12 @@ class SinglePixel:
                 rows: torch.Tensor | None = None, return_arms: bool = False):
         """x: (B, N). `rows` overrides the true operator, to test operator mismatch."""
         W = self.rows if rows is None else rows
-        tot = x.clamp(min=0).sum(1, keepdim=True)
-        dif = x.clamp(min=0) @ W.T
+        # The rates feed a Poisson draw, which is chaotic: a change in the last bit of a rate can move the whole noise
+        # stream. A float32 product depends on thread count and CPU. In float64 these sums of float32 values are exact
+        # (+-1 patterns, ordinary reflectances), so the same seed gives the same noise on every machine.
+        xc = x.clamp(min=0).double()
+        tot = xc.sum(1, keepdim=True).float()
+        dif = (xc @ W.double().T).float()
         plus, minus = [(self.dose * (tot + s * dif) / 2).clamp(min=0) + self.dark for s in (1, -1)]
         if self.excess == 1.0:
             a, b = torch.poisson(plus, generator=gen), torch.poisson(minus, generator=gen)
