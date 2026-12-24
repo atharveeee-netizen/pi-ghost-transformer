@@ -41,3 +41,9 @@ def cluster_bootstrap(fn, groups: np.ndarray, strata: np.ndarray, B: int = 1000,
         vals.append(fn(idx))
     v = np.array(vals, float)
     return tuple(np.nanpercentile(v, [2.5, 97.5]))
+
+
+def image_level(y: np.ndarray, s: np.ndarray, image: np.ndarray):
+    """One label and one score per source image: its worst tile. For data that only say which images are defective."""
+    ids = np.unique(image)
+    return (np.array([y[image == i].max() for i in ids]), np.array([s[image == i].max() for i in ids]), ids)

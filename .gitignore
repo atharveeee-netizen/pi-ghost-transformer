@@ -11,9 +11,14 @@ __pycache__/
 # Datasets and benchmark directories
 data/aitex/
 data/benchmarks/
+data/raw_fabrid/
+data/lusitano/
 *.zip
 *.tar.gz
 *.tar.xz
+
+# Run folders: weights, checkpoints, per-run logs
+runs/
 
 # Training logs
 *.log
