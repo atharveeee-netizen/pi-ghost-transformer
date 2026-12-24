@@ -11,7 +11,7 @@
 
 Single-pixel imaging (SPI) offers unique advantages for industrial inspection in non-visible spectral bands and photon-scarce operating environments. However, deep neural network reconstructors deployed on high-speed textile quality-assurance conveyors face two persistent points of failure: optical wavefront aberrations (defocus shift due to mechanical flutter or operator misalignment) and out-of-distribution material shifts (unseen fabric weave textures). Under low photon flux, deep SPI models often produce plausible-looking yet structurally inaccurate reconstructions without signaling confidence degradation. In this paper, we formulate a physics-aware, risk-calibrated computational imaging framework for trustworthy textile defect inspection. 
 
-Rather than relying solely on evidential neural uncertainty—which we show empirically possesses near-zero correlation ($\rho \approx 0.003$) with spatial reconstruction error—we introduce a normalized physical measurement-consistency residual $S_{\text{mc}}(y, \hat{x}) = \frac{1}{M}\sum_{m=1}^M \frac{|y_m - [A_0(\hat{x})]_m|}{\sigma_m}$ derived from Poisson-Gaussian counting statistics. By combining this forward consistency score with epistemic bounds, we calibrate a three-tier operational inspection policy: **Accept** (automated pass/fail call), **Re-measure** (triggering an autonomous secondary photon burst), and **Refer** (abstaining to human expert review). 
+Rather than relying solely on evidential neural uncertainty - which we show empirically possesses near-zero correlation ($\rho \approx 0.003$) with spatial reconstruction error - we introduce a normalized physical measurement-consistency residual $S_{\text{mc}}(y, \hat{x}) = \frac{1}{M}\sum_{m=1}^M \frac{|y_m - [A_0(\hat{x})]_m|}{\sigma_m}$ derived from Poisson-Gaussian counting statistics. By combining this forward consistency score with epistemic bounds, we calibrate a three-tier operational inspection policy: **Accept** (automated pass/fail call), **Re-measure** (triggering an autonomous secondary photon burst), and **Refer** (abstaining to human expert review). 
 
 Evaluated across four textile defect benchmarks (TILDA 400, DAGM 2007, MVTec AD, and AITEX AFID), our framework demonstrates: (1) an honest $+2.35$ to $+6.22\text{ dB}$ PSNR improvement over properly denoised industrial line-scan cameras under equal photon budgets ($N_{\text{total}} = 5,120$ photons); (2) autonomous detection of unknown optical defocus ($a_4 \in [0.5, 3.0]$); and (3) under extreme zero-shot cross-fabric shift on unseen AITEX weaves where raw classifiers suffer complete domain collapse (AUROC $\approx 0.496$), the selective policy autonomously refers $83.4\%$ of ambiguous inspections, guarding automated production lines against undetected fabric defects.
 
@@ -19,7 +19,7 @@ Evaluated across four textile defect benchmarks (TILDA 400, DAGM 2007, MVTec AD,
 
 ## 1. Introduction
 
-Industrial textile inspection demands high-speed, continuous quality assurance on rapidly translating conveyors [1, 2]. Traditional automated optical inspection (AOI) systems rely on multi-megapixel line-scan CMOS/CCD cameras. However, under high web speeds ($> 60\text{ m/min}$) and low illumination levels, exposure times are constrained to microseconds per line, pushing sensors into severe photon shot-noise regimes and inducing 1D motion blur [3]. 
+Industrial textile inspection demands high-speed, continuous quality assurance on rapidly translating conveyors [1, 2]. Traditional automated optical inspection (AOI) systems rely on multi-megapixel line-scan CMOS/CCD cameras. However, under high web speeds ($> 60\text{ m/min}$) and low illumination levels, exposure times are constrained to microseconds per line, pushing sensors into severe photon shot-noise regimes and inducing 1D motion blur. 
 
 Single-pixel imaging (SPI) using digital micromirror devices (DMDs) and single-element photodetectors (such as avalanche photodiodes or single-photon avalanche diodes, SPADs) represents an attractive computational alternative [4, 5]. By projecting spatial illumination patterns and multiplexing light into temporal bucket measurements, SPI captures scene information with high temporal resolution and wide spectral sensitivity.
 
@@ -140,14 +140,14 @@ By connecting photon-limited single-pixel reconstruction, physical forward measu
 
 ## References
 
-1. Silvestre-Blanes, J., et al. (2019). "A Public Fabric Database for Defect Detection (AITEX)." *Textile Research Journal*, 89(18), 3745–3755.
-2. Carrilho, R., et al. (2025). "LUSITANOv2: A High-Resolution Multi-Defect Textile Dataset." *Electronics*, 14(19), 4403.
-3. Zheng, Y., et al. (2025). "Robust deep compressive sensing for computational imaging." *Pattern Recognition*, 158, 112555.
+1. Silvestre-Blanes, J., Albero-Albero, T., Miralles, I., Pérez-Llorens, R., & Moreno, J. (2019). "A Public Fabric Database for Defect Detection Methods and Results." *Autex Research Journal*, 19(4), 363-374. doi:10.2478/aut-2019-0035.
+2. Carrilho, R., Hambarde, K. A., & Proença, H. (2024). "A Novel Dataset for Fabric Defect Detection: Bridging Gaps in Anomaly Detection." *Applied Sciences*, 14(12), 5298. doi:10.3390/app14125298. (Replaces an earlier entry "LUSITANOv2, Electronics 14(19), 4403", whose DOI has no Crossref record and could not be confirmed.)
+3. Removed. The entry "Zheng et al. 2025, Robust deep compressive sensing, Pattern Recognition 158, 112555" could not be confirmed: the DOI 10.1016/j.patcog.2025.112555 belongs to a different paper (Liang et al. 2026, on the adversarial robustness of single-pixel imaging), which was not checked against the sentence the citation supported. The numbering is kept.
 4. Shapiro, J. H. (2008). "Computational ghost imaging." *Physical Review A*, 78(6), 061802.
-5. Liu, X., et al. (2020). "Photon-limited single-pixel imaging." *Optics Express*, 28(6), 8145–8155.
-6. Shang, J., et al. (2023). "Approximating the uncertainty of deep learning predictions in single-pixel imaging." *Communications Engineering*, 2(1), 103.
+5. Liu, X., Shi, J., Sun, L., Li, Y., Fan, J., & Zeng, G. (2020). "Photon-limited single-pixel imaging." *Optics Express*, 28(6), 8132. doi:10.1364/OE.381785.
+6. Shang, R., O’Brien, M. A., Wang, F., Situ, G., & Luke, G. P. (2023). "Approximating the uncertainty of deep learning reconstruction predictions in single-pixel imaging." *Communications Engineering*, 2(1), article 53. doi:10.1038/s44172-023-00103-1.
 7. Harwit, M., & Sloane, N. J. A. (1979). *Hadamard Transform Optics*. Academic Press.
-8. Amini, A., et al. (2020). "Deep evidential regression." *NeurIPS*, 33, 14927–14937.
-9. Hennhöfer, O., et al. (2026). "Conformal Anomaly Detection in Python." *PMLR*, 329, 613–632.
+8. Amini, A., et al. (2020). "Deep evidential regression." *NeurIPS*, 33, 14927-14937.
+9. Hennhöfer, O., et al. (2026). "Conformal Anomaly Detection in Python." *PMLR*, 329, 613-632.
 10. Xu, Y., et al. (2025). "Selective Conformal Risk Control." *arXiv:2512.12844*.
-11. Geifman, Y., & El-Yaniv, R. (2017). "Selective classification for deep neural networks." *NeurIPS*, 30, 4885–4894.
+11. Geifman, Y., & El-Yaniv, R. (2017). "Selective classification for deep neural networks." *NeurIPS*, 30, 4885-4894.
