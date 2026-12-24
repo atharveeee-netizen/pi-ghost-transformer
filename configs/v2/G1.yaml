@@ -1,0 +1,34 @@
+name: G1
+description: "tuning on groups 01 and 03: does learning help, and which size"
+data:
+  aitex:
+    root: data/aitex
+    kw: {side: 64, down: 2, min_defect_px: 8.0}
+    holds: ["01", "03"]
+settings:
+  sensor: spi
+  ablation: null
+  detector: counting
+  web: {pixel_m: 0.0005, speed_m_s: 1.0}     # 0.5 mm pixels, fabric at 1 m/s: a 64-row tile passes in 32 ms
+  phis: [1000, 10000, 100000]                 # one network serves all three light levels
+  read_noise: 250.0                           # electrons rms of the SWIR line-scan camera
+  patterns: auto
+  candidates: [8, 16, 32, 64, 128]
+  order: task
+  width: 16                                # width, steps and lr are set by the axes below
+  residual: false
+  steps: 3000
+  lr: 0.001
+  batch: 256
+  lam: 0.0
+  amp: true                                   # mixed precision for the network only
+  max_normal: 1200                    # defect-free test tiles kept; every defective tile is kept
+  cal_fraction: 0.4                           # share of the non-test images held back to calibrate the decision rule (0.4: see PROTOCOL.md)
+  untrained: []
+  ckpt_every: 500
+  log_every: 100
+axes:
+  seed: [0]
+  width: [16, 32, 48]
+  steps: [3000, 10000]
+  lr: [0.001, 0.003]

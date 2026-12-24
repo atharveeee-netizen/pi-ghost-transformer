@@ -1,0 +1,42 @@
+{
+ "args": {
+  "hold": "02",
+  "sensor": "cam_flood",
+  "phis": "1e3,1e4,1e5",
+  "read_noise": 250.0,
+  "patterns": 512,
+  "steps": 900,
+  "batch": 32,
+  "seed": 0,
+  "threads": 1,
+  "data": "data/aitex",
+  "out": "results/v2"
+ },
+ "summary": {
+  "1000": {
+   "auroc": [
+    0.4236343204975128
+   ],
+   "chi2": null,
+   "nmse_prior": 1.0014207363128662,
+   "nmse_refined": 1.0016505718231201
+  },
+  "10000": {
+   "auroc": [
+    0.5574969053268433
+   ],
+   "chi2": null,
+   "nmse_prior": 1.0697622299194336,
+   "nmse_refined": 1.0733848810195923
+  },
+  "100000": {
+   "auroc": [
+    0.8437829613685608
+   ],
+   "chi2": null,
+   "nmse_prior": 0.7928097248077393,
+   "nmse_refined": 0.8059686422348022
+  }
+ },
+ "seconds": 540.4433529376984
+}

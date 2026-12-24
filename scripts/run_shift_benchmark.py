@@ -67,7 +67,7 @@ def run_optical_shift_sweep(
                 
                 # Apply optical shift to forward measurement
                 opt_shift = torch.zeros(B, 11, device=device)
-                opt_shift[:, 4] = a4
+                opt_shift[:, 3] = a4                 # Noll 4 = defocus = array index 3
                 y_meas, _ = fwd_model.forward_sample(images, opt_shift)
 
                 # Blind reconstruction (mode C: no oracle defocus parameter)

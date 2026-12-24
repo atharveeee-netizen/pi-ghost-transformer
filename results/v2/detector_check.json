@@ -1,0 +1,3381 @@
+{
+ "args": {
+  "data": "data/aitex",
+  "out": "results/v2/detector_check.json",
+  "i_n": 1e-13,
+  "gain": 10.0,
+  "excess": 5.0,
+  "pixel": 0.0005,
+  "speed": 1.0,
+  "noise_seeds": 3
+ },
+ "tile_s": 0.032,
+ "photons_per_second": {
+  "1000": 54136436.462402344,
+  "10000": 541364364.6240234,
+  "100000": 5413643646.240234,
+  "1e+06": 54136436462.40234
+ },
+ "results": [
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.8288266062736511,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.41548339525858563,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.5208050409952799,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.8928262790044149,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.427995224793752,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.526073177655538,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.8307609955469767,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.4022718866666158,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.5233156283696493,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.7946248650550842,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.5317529042561849,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.5236860513687134,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.7026793360710144,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.3181462635596593,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.5441412429014841,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.6649792194366455,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.3943696717421214,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.44507553180058795,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.6304482022921244,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.5274313688278198,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.5624974370002747,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.9083837668100992,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.5660369694232941,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.8496933976809183,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.8682965040206909,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.5428653756777445,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.8833189407984415,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.8640161156654358,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.5395727852980295,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.7752808729807535,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.8367699583371481,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.4876733720302582,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.7263859709103903,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.8168909748395284,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.5002263784408569,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.6664197246233622,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.7917850017547607,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.5210108160972595,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.5749269525210062,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.6235337853431702,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.4477507571379344,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.6253035267194113,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.9028275012969971,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.9444376031557719,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.9053381085395813,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.8446722030639648,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.8855002522468567,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.8644688725471497,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.8474297126134237,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.8311314185460409,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.832860012849172,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.811828633149465,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.7908795277277628,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.8316252827644348,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.7914145787556967,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.7245750427246094,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.7948718070983887,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.8093591729799906,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.5976457993189493,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.8016216158866882,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.7201712131500244,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.4113676647345225,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.687945028146108,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.9038564562797546,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.9089187979698181,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.9044326543807983,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.842038114865621,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.8421204090118408,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.8363995353380839,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.8277565240859985,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.841132640838623,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.8305552204449972,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.8173437118530273,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.8178375959396362,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.8185784419377645,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.7901798486709595,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.8055315613746643,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.8052022854487101,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.7559781074523926,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.7969708244005839,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.7681195338567098,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "00",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.7585710287094116,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "00",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.6881096561749777,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "00",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.721652885278066,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.9508650104204813,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.5594223141670227,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.8878822922706604,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.9432074427604675,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.5292863746484121,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.8694894909858704,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.9433503150939941,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.5014442404111227,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.8438291748364767,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.8940338492393494,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.4905989368756612,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.7598239183425903,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.8553097049395243,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.482089896996816,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.6146470705668131,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.8582792480786642,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.5089666446050009,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.5338662266731262,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.824552059173584,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.517311563094457,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.5482197999954224,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.979436973730723,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.8756487369537354,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.9502896070480347,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.9701382517814636,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.8552363514900208,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.9361831943194071,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.9663924972216288,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.8329278628031412,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.9398941795031229,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.9638476967811584,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.7729108730951945,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.9151992599169413,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.943112830320994,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.6081672708193461,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.8773787419001261,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.8977911671002706,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.538826455672582,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.8588662346204122,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.876896063486735,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.5045760075251261,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.8480846285820007,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.982082188129425,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.9720304210980734,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.9795953035354614,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.9750308990478516,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.9483124812444051,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.9691380858421326,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.9743860165278116,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.9450185298919678,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.9699837962786356,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.9714434544245402,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.9379672408103943,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.9654039144515991,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.9626660545667013,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.8904386758804321,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.9529502789179484,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.9585418502489725,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.8756912350654602,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.9308001200358073,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.9190068046251932,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.8712002038955688,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.8738724191983541,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.9815029303232828,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.9824992219607035,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.9817269047101339,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.975637157758077,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.9746717810630798,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.9753205180168152,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.97902379433314,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.9767184257507324,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.9813523292541504,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.9706170956293741,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.9718219041824341,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.9713778098424276,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.9633572697639465,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.9598007202148438,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.9619246323903402,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.9575648705164591,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.9596539934476217,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.9610711932182312,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "01",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.9441226323445638,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "01",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.9445165395736694,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "01",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.932649830977122,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.8415435155232748,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.5204118291536967,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.7571729024251302,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.8829975922902426,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.46142680446306866,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.6778933604558309,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.8866005539894104,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.5026096602280935,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.6082204381624857,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.8635973731676737,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.5011582175890604,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.6341045101483663,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.8363608519236246,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.5315688749154409,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.6353433529535929,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.7963801821072897,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.47934260964393616,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.5634346405665079,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.7595296700795492,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.4924385646979014,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.4720817307631175,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.8989891211191813,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.7441136042277018,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.8584513465563456,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.9349856376647949,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.6922171711921692,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.8812785943349203,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.9351029197374979,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.6674290498097738,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.8795009255409241,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.9202439785003662,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.5760431289672852,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.836522102355957,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.9212958812713623,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.5249457657337189,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.8590414524078369,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.8882425824801127,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.51784614721934,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.8200247883796692,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.8511464993158976,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.5157459378242493,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.727887491385142,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.9235720038414001,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.8842767675717672,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.9199030995368958,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.923161506652832,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.8871869643529257,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.9089036583900452,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.9367266297340393,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.9007227818171183,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.9373387296994528,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.9230002164840698,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.9029512604077657,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.9177625775337219,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.9335158665974935,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.8558306892712911,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.9280766447385153,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.9087900122006735,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.8235397537549337,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.8974203864733378,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.8941656351089478,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.7563262383143107,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.8585136731465658,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.9227106769879659,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.9240741729736328,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.9223881363868713,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.92417311668396,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.9245066444079081,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.9243527054786682,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.9386179049809774,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.9394792517026266,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.9376832644144694,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.9242207606633505,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.9283368587493896,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.9231944878896078,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.933292289574941,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.9326178828875223,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.9320937395095825,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.9125469128290812,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.9202146530151367,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.9155964255332947,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "02",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.8892725308736166,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "02",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.8934655586878458,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "02",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.8948180476824442,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.6673885583877563,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.4885695278644562,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.5204208691914877,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.654515544573466,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.47933387756347656,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.5145115454991659,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.6657829085985819,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.5042328536510468,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.5184966027736664,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.5934969981511434,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.5014198025067648,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.5111371477444967,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.5704565246899923,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.513348400592804,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.4824516177177429,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.5680935382843018,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.49305713176727295,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.5122895538806915,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.5391994118690491,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.5207053422927856,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.5147113104661306,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.5905309716860453,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.48808910449345905,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.6483875115712484,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.7021465102831522,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.5191173752148946,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.6109935442606608,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.6856436928113302,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.49415138363838196,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.6167725920677185,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.7052250703175863,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.5292418201764425,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.5556680758794149,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.7755147020022074,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.5171084006627401,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.5648000836372375,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.7276296019554138,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.49558887879053753,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.5468003153800964,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.6605221827824911,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.49429044127464294,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.5253844658533732,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.5860844254493713,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.6776875058809916,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.5923452178637186,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.6884997487068176,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.6334322094917297,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.680719276269277,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.7239340742429098,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.6304813226064047,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.7046194672584534,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.742051382859548,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.5733466744422913,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.7150435447692871,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.8123157421747843,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.6037870844205221,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.7994995911916097,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.8256438970565796,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.5386317372322083,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.7679908672968546,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.7607629100481669,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.5405622919400533,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.695928712685903,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.5848454236984253,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.582141121228536,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.5858126282691956,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.6833755572636923,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.6858194470405579,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.683728297551473,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.7121382157007853,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.7312454779942831,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.71473761399587,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.7320356567700704,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.7397819757461548,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.737649122873942,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.8158936699231466,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.8215829928716024,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.8112714290618896,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.8400669693946838,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.8250636061032613,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.8277413646380106,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "03",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.788951595624288,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "03",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.7627548178037008,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "03",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.7803354263305664,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.8746715386708578,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.453434020280838,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 8,
+   "auroc": 0.5037756264209747,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.7348214586575826,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.6052609582742056,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 16,
+   "auroc": 0.6321466962496439,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.7479600509007772,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.4776090582211812,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 32,
+   "auroc": 0.5084778467814127,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.6737200021743774,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.4568915565808614,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 64,
+   "auroc": 0.4242524902025859,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.5721516807874044,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.5290570557117462,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 128,
+   "auroc": 0.45253506302833557,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.4113075037797292,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.5099714994430542,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 256,
+   "auroc": 0.4563383460044861,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.4052775700887044,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.5268995563189188,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 1000.0,
+   "patterns": 512,
+   "auroc": 0.4325782060623169,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.8689735333124796,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.5930628081162771,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 8,
+   "auroc": 0.82933642466863,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.8431942065556844,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.48941996693611145,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 16,
+   "auroc": 0.7818991541862488,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.8990401824315389,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.4784388641516368,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 32,
+   "auroc": 0.6395043134689331,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.8582690159479777,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.49650096893310547,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 64,
+   "auroc": 0.5668409069379171,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.7745415369669596,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.42486100395520526,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 128,
+   "auroc": 0.4578319986661275,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.6562111179033915,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.5390700697898865,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 256,
+   "auroc": 0.4298398594061534,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.5365529855092367,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.4976903796195984,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 10000.0,
+   "patterns": 512,
+   "auroc": 0.3844770888487498,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.8631925384203593,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.786518414815267,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 8,
+   "auroc": 0.8567200501759847,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.8467070460319519,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.7998782992362976,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 16,
+   "auroc": 0.8513263066609701,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.8631648818651835,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.7860481937726339,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 32,
+   "auroc": 0.8779077728589376,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.910685141881307,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.754875123500824,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 64,
+   "auroc": 0.8696373899777731,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.8392387827237447,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.7242275873819987,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 128,
+   "auroc": 0.8251320918401083,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.7856333057085673,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.6794456839561462,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 256,
+   "auroc": 0.6568196018536886,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.7830885251363119,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.49188171823819477,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 100000.0,
+   "patterns": 512,
+   "auroc": 0.6044588287671407,
+   "amplifier_e": 348.9109643169016
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.8641329805056254,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.8675628503163656,
+   "amplifier_e": 27912.877145352126
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 8,
+   "auroc": 0.8603435357411703,
+   "amplifier_e": 2791.2877145352127
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.8436367511749268,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.8399302959442139,
+   "amplifier_e": 19737.384711905488
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 16,
+   "auroc": 0.8386579354604086,
+   "amplifier_e": 1973.7384711905488
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.8816142479578654,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.8827206691106161,
+   "amplifier_e": 13956.438572676063
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 32,
+   "auroc": 0.8855419953664144,
+   "amplifier_e": 1395.6438572676063
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.9163555105527242,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.9135064880053202,
+   "amplifier_e": 9868.692355952744
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 64,
+   "auroc": 0.9045998851458231,
+   "amplifier_e": 986.8692355952744
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.867867132027944,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.8613946040471395,
+   "amplifier_e": 6978.219286338031
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 128,
+   "auroc": 0.8548391660054525,
+   "amplifier_e": 697.8219286338032
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.8172212640444437,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.8414239486058553,
+   "amplifier_e": 4934.346177976372
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 256,
+   "auroc": 0.8161148428916931,
+   "amplifier_e": 493.4346177976372
+  },
+  {
+   "fabric": "04",
+   "detector": "counting",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.7703648408253988,
+   "amplifier_e": 0.0
+  },
+  {
+   "fabric": "04",
+   "detector": "photodiode",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.7843885620435079,
+   "amplifier_e": 3489.1096431690157
+  },
+  {
+   "fabric": "04",
+   "detector": "apd",
+   "phi": 1000000.0,
+   "patterns": 512,
+   "auroc": 0.759992241859436,
+   "amplifier_e": 348.9109643169016
+  }
+ ]
+}

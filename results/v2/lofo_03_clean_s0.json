@@ -1,0 +1,30 @@
+{
+ "args": {
+  "hold": "03",
+  "sensor": "clean",
+  "phis": "1e3,1e4,1e5",
+  "read_noise": 250.0,
+  "patterns": 512,
+  "steps": 700,
+  "lam": 0.0,
+  "max_normal": 1200,
+  "batch": 32,
+  "seed": 0,
+  "threads": 1,
+  "data": "data/aitex",
+  "out": "results/v2"
+ },
+ "summary": {
+  "inf": {
+   "auroc": [
+    0.8515616655349731
+   ],
+   "chi2": [
+    0.80938321352005
+   ],
+   "nmse_prior": 0.0,
+   "nmse_refined": null
+  }
+ },
+ "seconds": 237.05318093299866
+}
