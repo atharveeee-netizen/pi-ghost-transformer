@@ -32,7 +32,8 @@ class SpiFront:
     def __init__(self, phi, rows, C, mu, xbar, stages=STAGES, device="cpu", **detector):
         self.phi, self.device = phi, torch.device(device)
         self.sensor = optics.SinglePixel(phi, rows.to(device), **detector)
-        self.post = bayes.StagePosterior(C, mu, rows, self.sensor.variance(xbar), stages, device)
+        self.noise_var = self.sensor.variance(xbar)         # of one difference y; baselines build their own models from it
+        self.post = bayes.StagePosterior(C, mu, rows, self.noise_var, stages, device)
         self.K = len(stages)
 
     def observe(self, x, gen=None, rows=None):
@@ -89,6 +90,61 @@ def augment(b: np.ndarray, rng) -> np.ndarray:
     return b
 
 
+class Sampler:
+    """Half-defective batches, matched by fabric: the sampling every learned model in this package trains on.
+
+    Fabrics are drawn first and evenly, and each defective tile is matched by a normal tile of the same
+    fabric. Without this a network learns which fabric has most defects. Defective tiles are real training
+    defects and drawn ones in equal parts (all drawn if the training fabrics have no labelled defect).
+    """
+
+    def __init__(self, tiles: Tiles, batch: int):
+        self.tiles, self.h = tiles, batch // 2
+        self.neg = {f: np.flatnonzero((tiles.y == 0) & (tiles.fabric == f)) for f in np.unique(tiles.fabric)}
+        self.pos = {f: np.flatnonzero((tiles.y == 1) & (tiles.fabric == f)) for f in self.neg}
+        self.codes, self.sick = list(self.neg), [f for f in self.pos if len(self.pos[f])]
+
+    def draw(self, rng):
+        """(batch, side, side) tiles, h normal then h defective, and their 0/1 labels."""
+        t, h = self.tiles, self.h
+        nr = h // 2 if self.sick else 0
+        fr, fd = rng.choice(self.sick, nr) if nr else [], rng.choice(self.codes, h - nr)
+        r = [t.x[rng.choice(self.pos[f])] for f in fr]
+        d = [synth_defect(t.x[rng.choice(self.neg[f])], rng) for f in fd]
+        a = [t.x[rng.choice(self.neg[f])] for f in [*fr, *fd]]          # same fabrics as the defects
+        return augment(np.stack([*a, *r, *d]), rng).copy(), torch.cat([torch.zeros(h), torch.ones(h)])
+
+
+class StageHead:
+    """The main model: StageNet and the way it reads a front end. Other heads (baselines) have the same two members."""
+
+    def __init__(self, tex: float, lam: float = 0.0):
+        self.net, self.tex, self.lam = StageNet(), tex, lam
+
+    def logits(self, f, obs, k, x, amp):
+        """(logit, extra loss). x is only needed for the optional image-correction loss."""
+        mean, std, frac, chi = f.view(obs, k)
+        with torch.autocast(f.device.type, dtype=torch.bfloat16, enabled=amp):         # the network only
+            logit, corr = self.net(mean, std, self.tex, stage_info(std, self.tex, frac, chi), correct=self.lam > 0)
+        extra = self.lam * F.mse_loss(f.refine(mean, corr.float(), k), x) / self.tex ** 2 if self.lam > 0 else 0.0
+        return logit.float(), extra
+
+
+def observations(front, x: np.ndarray, seed=0, batch=256, rows=None):
+    """Yield (flat tiles, what the front end observes of them), a batch at a time, from one noise stream."""
+    gen = generator(front.device, seed)
+    for i in range(0, len(x), batch):
+        b = torch.from_numpy(x[i:i + batch].reshape(len(x[i:i + batch]), -1)).to(front.device)
+        yield b, front.observe(b, gen, rows=rows)
+
+
+@torch.no_grad()
+def score_head(head, front, x: np.ndarray, seed=0, batch=256) -> np.ndarray:
+    """(n, K) defect logits of any head, one column per stage."""
+    return torch.cat([torch.stack([head.logits(front, obs, k, b, False)[0] for k in range(front.K)], 1)
+                      for b, obs in observations(front, x, seed, batch)]).cpu().numpy()
+
+
 def _save(path, step, cfg, net, opt, sched, rng, gen, dev):
     """Write everything that decides what the next step does, then swap the file in whole."""
     state = dict(step=step, cfg=cfg, net=net.state_dict(), opt=opt.state_dict(), sched=sched.state_dict(),
@@ -109,14 +165,14 @@ def _resume(path, cfg, net, opt, sched, rng, gen) -> int:
     return s["step"]
 
 
-def train(fronts, tiles: Tiles, tex: float, steps=700, batch=32, lr=2e-3, lam=0.0, seed=0, device="cpu", amp=False,
-          log_every=0, log_path=None, ckpt=None, ckpt_every=0):
+def train(fronts, tiles: Tiles, tex: float | None, steps=700, batch=32, lr=2e-3, lam=0.0, seed=0, device="cpu", amp=False,
+          log_every=0, log_path=None, ckpt=None, ckpt_every=0, head=None):
     """One network for all fronts in the list (e.g. several photon levels) and all their stages.
 
-    Half of every batch is defective: real training defects and drawn ones, in equal parts.
-    Fabrics are drawn first and evenly, and each defective tile is matched by a normal tile
-    of the same fabric. Without this the network learns which fabric has most defects.
-    lam > 0 also trains the image correction; inspection alone does not need it.
+    Batches come from Sampler. lam > 0 also trains the image correction; inspection alone does not need it.
+    head: another model to train with the same loop and sampling (a baseline); it must build its own weights
+    from its own seed and offer .net and .logits(front, obs, k, x, amp). The default is StageHead(tex, lam),
+    which is the only user of `tex` (texture std); a head that brings its own scaling may be given tex=None.
 
     The number of steps is fixed and the weights of the last step are returned. `tiles` are training
     tiles; no test data reaches this function, so no epoch can be chosen by a test score.
@@ -129,31 +185,19 @@ def train(fronts, tiles: Tiles, tex: float, steps=700, batch=32, lr=2e-3, lam=0.
     dev, cfg = torch.device(device), dict(steps=steps, batch=batch, lr=lr, lam=lam, seed=seed)
     rng = np.random.default_rng(seed); torch.manual_seed(seed)
     gen = generator(dev, seed + 1)
-    net = StageNet().to(dev)
+    head = head or StageHead(tex, lam)             # builds StageNet here, after the seed, as it always did
+    net = head.net.to(dev)
     opt = torch.optim.AdamW(net.parameters(), lr=lr, weight_decay=1e-2)
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, lr, total_steps=steps, pct_start=0.1)
     start = _resume(ckpt, cfg, net, opt, sched, rng, gen) if ckpt and os.path.exists(ckpt) else 0
-    neg = {f: np.flatnonzero((tiles.y == 0) & (tiles.fabric == f)) for f in np.unique(tiles.fabric)}
-    pos = {f: np.flatnonzero((tiles.y == 1) & (tiles.fabric == f)) for f in neg}
-    codes, sick = list(neg), [f for f in pos if len(pos[f])]
-    t0 = time.time()
+    sampler, t0 = Sampler(tiles, batch), time.time()
     for it in range(start, steps):
-        h = batch // 2
-        nr = h // 2 if sick else 0
-        fr, fd = rng.choice(sick, nr) if nr else [], rng.choice(codes, h - nr)
-        r = [tiles.x[rng.choice(pos[f])] for f in fr]
-        d = [synth_defect(tiles.x[rng.choice(neg[f])], rng) for f in fd]
-        a = [tiles.x[rng.choice(neg[f])] for f in [*fr, *fd]]          # same fabrics as the defects
-        x = torch.from_numpy(augment(np.stack([*a, *r, *d]), rng).copy()).flatten(1).to(dev)
-        y = torch.cat([torch.zeros(h), torch.ones(h)]).to(dev)
+        x, y = sampler.draw(rng)
+        x, y = torch.from_numpy(x).flatten(1).to(dev), y.to(dev)
         f = fronts[rng.integers(len(fronts))]
         k = int(rng.integers(f.K))
-        mean, std, frac, chi = f.view(f.observe(x, gen), k)
-        with torch.autocast(dev.type, dtype=torch.bfloat16, enabled=amp):
-            logit, corr = net(mean, std, tex, stage_info(std, tex, frac, chi), correct=lam > 0)
-        loss = F.binary_cross_entropy_with_logits(logit.float(), y)
-        if lam > 0:
-            loss = loss + lam * F.mse_loss(f.refine(mean, corr.float(), k), x) / tex ** 2
+        logit, extra = head.logits(f, f.observe(x, gen), k, x, amp)
+        loss = F.binary_cross_entropy_with_logits(logit, y) + extra
         opt.zero_grad(); loss.backward()
         torch.nn.utils.clip_grad_norm_(net.parameters(), 1.0)
         opt.step(); sched.step()
@@ -175,11 +219,8 @@ def score(net, front, x: np.ndarray, tex: float, seed=0, rows=None, batch=256, w
     """(n, K) defect scores at every stage, the non-learned chi2 score, and reconstructions.
 
     The network and the front end must be on the same device."""
-    gen = generator(front.device, seed)
     S, Q, R = [], [], []
-    for i in range(0, len(x), batch):
-        b = torch.from_numpy(x[i:i + batch].reshape(len(x[i:i + batch]), -1)).to(front.device)
-        obs = front.observe(b, gen, rows=rows)
+    for _, obs in observations(front, x, seed, batch, rows):
         s, q = [], []
         for k in range(front.K):
             mean, std, frac, chi = front.view(obs, k)
