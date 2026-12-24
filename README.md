@@ -78,6 +78,7 @@ Check the layout with `python scripts/v2/check_data.py`. Datasets, weights and r
 ## Running the experiments
 
 Everything is defined by config files in [configs/v2](configs/v2). The runner lists by default and trains only with `--go`.
+The order to follow, with the pass condition of each step, is in [docs/v2/RUN_ORDER.md](docs/v2/RUN_ORDER.md).
 
 ```bash
 python scripts/v2/run_grid.py --all                      # list every run (301 in all), trains nothing
