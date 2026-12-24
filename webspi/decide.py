@@ -38,6 +38,25 @@ def normalise(ref_normal: np.ndarray, s: np.ndarray) -> np.ndarray:
     return out
 
 
+def min_units(alpha: float) -> int:
+    """Fewest calibration units for which `lower_quantile` is finite: floor(alpha (n + 1)) >= 1, i.e. n >= 1 / alpha - 1."""
+    return int(np.ceil(1.0 / alpha - 1.0 - 1e-9))
+
+
+def split_units(units: np.ndarray, parts: int, rng: np.random.Generator) -> list:
+    """The distinct units (source images) in random order, cut into `parts` groups of near-equal size.
+
+    Cut the units, never the tiles: tiles of one image are not independent, so an image must be wholly inside
+    one part (reference, calibration or evaluation) or calibration would see what evaluation sees.
+    """
+    return np.array_split(rng.permutation(np.unique(units)), parts)
+
+
+def one_per_unit(units: np.ndarray, rng: np.random.Generator) -> np.ndarray:
+    """Index of one random member of every distinct unit (in sorted unit order): one independent draw per image."""
+    return np.array([rng.choice(np.flatnonzero(units == u)) for u in np.unique(units)], dtype=int)
+
+
 def group_max(v: np.ndarray, groups: np.ndarray) -> np.ndarray:
     return np.array([v[groups == g].max() for g in np.unique(groups)])
 

@@ -46,8 +46,39 @@ class SpiFront:
         return self.post.refine(mean, f, k)
 
 
+class FeatureCameraFront:
+    """Line-scan camera read through its own M task-ordered features: the camera counterpart of SpiFront.
+
+    The single pixel is judged on its best few features, so the camera is too: its image is projected on M
+    task-ordered Hadamard rows (patterns.camera_task_rows) and the same Gaussian posterior and chi2 are applied to
+    those M numbers, exactly as scripts/v2/matched_subspace.py does. One stage: the camera has no partial result.
+    `observe` returns the camera image; the features are taken in `view`.
+    """
+    K = 1
+
+    def __init__(self, phi, C, mu, xbar, read_noise, light, rows, side=64, device="cpu"):
+        self.phi, self.device = phi, torch.device(device)
+        self.sensor = optics.LineScan(phi, read_noise, light, side)
+        self.noise_var = rows.shape[1] * self.sensor.variance(xbar)         # of a +-1 feature of the whole image
+        self.post = bayes.StagePosterior(C, mu, rows, self.noise_var, (rows.shape[0],), device)
+
+    def observe(self, x, gen=None, rows=None):
+        return self.sensor.measure(x, gen)
+
+    def view(self, obs, k):
+        y = obs @ self.post.rows.T
+        return self.post.mean(y, 0), self.post.std[0], 1.0, self.post.chi2(y, 0)
+
+    def refine(self, mean, f, k):
+        return self.post.refine(mean, f, 0)
+
+
 class CameraFront:
-    """Line-scan camera + the same prior. One stage: the camera has no partial result."""
+    """LEGACY whole-image camera: its chi2 uses every pixel, while the single pixel's uses its best few features.
+
+    Kept because the saved 512-pattern results were made with it. New runs use FeatureCameraFront, which is the
+    fair counterpart; this one would hand the camera's network a weaker input than the single pixel's.
+    One stage: the camera has no partial result."""
     K = 1
 
     def __init__(self, phi, C, mu, xbar, read_noise, light, eig, side=64, device="cpu"):

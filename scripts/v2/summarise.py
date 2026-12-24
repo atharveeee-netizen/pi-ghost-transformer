@@ -5,61 +5,8 @@
 import argparse, glob, json, os, sys
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")))
 import numpy as np
-from webspi.decide import FLAG, REFER, RELEASE, AnyStageRule, PerStageRule, missed, normalise
+from webspi.analysis import boot, macro, rule_table
 from webspi.metrics import auroc
-
-
-def macro(y, s, fabric):
-    """Mean over fabrics of the AUROC inside each fabric, so shade differences cannot help."""
-    return float(np.nanmean([auroc(y[fabric == f], s[fabric == f]) for f in np.unique(fabric)]))
-
-
-def boot(y, fabric, image, scores, B=1000, seed=0):
-    """Bootstrap whole images inside fabric x has-defect strata. scores: name -> (n,)."""
-    rng = np.random.default_rng(seed)
-    st = {}
-    for g in np.unique(image):
-        i = np.flatnonzero(image == g)
-        st.setdefault((fabric[i[0]], y[i].max()), []).append(i)
-    out = {k: [] for k in scores}
-    for _ in range(B):
-        idx = np.concatenate([v[j] for v in st.values() for j in rng.integers(0, len(v), len(v))])
-        for k, s in scores.items():
-            out[k].append(macro(y[idx], s[idx], fabric[idx]))
-    return {k: np.array(v) for k, v in out.items()}
-
-
-def rule_table(runs, holds, g, share, a, rng):
-    """share: fraction of the tile's light used at each stage."""
-    acc = {n: [] for n in ("path", "stage")}
-    shift = {n: [] for n in ("path", "stage")}
-    for h in holds:
-        r = runs[h]
-        N, D = r[f"calN_{g}"], r[f"calS_{g}"]
-        for _ in range(a.splits):
-            n, d = rng.permutation(len(N)), rng.permutation(len(D))
-            ref, cn, tn = np.array_split(N[n], 3)
-            cd, td = np.array_split(D[d], 2)
-            u = lambda s: normalise(ref, s)
-            for name, R in (("path", AnyStageRule), ("stage", PerStageRule)):
-                rule = R.fit(u(cd), np.arange(len(cd)), u(cn), alpha=a.alpha, beta=a.beta)
-                ad, kd = rule.run(u(td)); an, kn = rule.run(u(tn))
-                acc[name].append([missed(ad, np.arange(len(ad))).mean(), (an == FLAG).mean(), (an == RELEASE).mean(),
-                                  (an == REFER).mean(), share[kn].mean(), (ad == FLAG).mean()])
-        ref, cn = np.array_split(N, 2)
-        yt = r["y"]; act_u = normalise(ref, r[f"test_{g}"])
-        for name, R in (("path", AnyStageRule), ("stage", PerStageRule)):
-            rule = R.fit(normalise(ref, D), np.arange(len(D)), normalise(ref, cn), alpha=a.alpha, beta=a.beta)
-            act, k = rule.run(act_u)
-            shift[name].append([missed(act[yt == 1], r["image"][yt == 1]).sum(), len(np.unique(r["image"][yt == 1])),
-                                (act[yt == 0] == FLAG).sum(), (act[yt == 0] == RELEASE).sum(), (yt == 0).sum(), share[k[yt == 0]].sum()])
-    out = {}
-    for name in ("path", "stage"):
-        m, s = np.mean(acc[name], 0), np.sum(shift[name], 0)
-        out[name] = dict(
-            same_source=dict(missed=m[0], false_flag=m[1], released=m[2], referred=m[3], light_used=m[4], defects_flagged=m[5]),
-            new_fabric=dict(missed_defects=int(s[0]), defects=int(s[1]), false_flag=s[2] / s[4], released=s[3] / s[4], light_used=s[5] / s[4]))
-    return out
 
 
 def main():
@@ -109,7 +56,10 @@ def main():
 
     # decision rule: exchangeable check on drawn defects, then the held-out fabric
     rng = np.random.default_rng(0)
-    res["rule"] = {t: {g: rule_table(runs[t], holds, g, counts[t] / counts[t][-1], a, rng) for g in phis} for t in spis}
+    rule = lambda t, g, unit: rule_table(runs[t], holds, g, counts[t] / counts[t][-1], a.alpha, a.beta, a.splits, rng, unit)
+    res["rule"] = {t: {g: rule(t, g, "tile") for g in phis} for t in spis}          # per tile: the original analysis
+    if all("calN_image" in runs[t][h] for t in spis for h in holds):                 # per source image: newer runs only
+        res["rule_image"] = {t: {g: rule(t, g, "image") for g in phis} for t in spis}
     json.dump(res, open(a.out, "w"), indent=1)
     print(json.dumps(res, indent=1))
 

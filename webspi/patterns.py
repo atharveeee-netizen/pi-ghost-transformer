@@ -89,15 +89,25 @@ def task_rows(m: FabricModel, phi: float, M: int, detector=None, web=None) -> to
     return torch.from_numpy(H[order[:M]])
 
 
-def select_pattern_count(train: Tiles, phi: float, candidates=COUNTS, detector=None, web=None, seed: int = 0) -> int:
-    """The pattern count that detects best at this light level, judged on training fabrics only.
+def camera_task_rows(m: FabricModel, phi: float, M: int, read_noise: float, light: str) -> torch.Tensor:
+    """The camera's own first M features in task order, as (M, N) rows of +-1.
 
-    Leave one TRAINING fabric out in turn: fit the prior and the task order on the others, measure the
-    left-out fabric through M patterns, and score the non-learned chi2 detector by AUROC. The count with
-    the best mean over fabrics wins; a tie goes to the smaller count, which needs a slower mirror.
+    Each pixel of the camera image has the noise of `LineScan.variance`; a Hadamard feature of N pixels has N times
+    that, and the order is set for this noise exactly as the single pixel's order is set for its own (task_rows).
     """
-    from . import detectors, optics
-    detector, web = detector or detectors.COUNTING, web or detectors.Web()
+    from . import optics
+    N = m.C.shape[0]
+    cam = optics.LineScan(phi, read_noise, light, int(round(N ** 0.5)))
+    H = hadamard_matrix(N)
+    return torch.from_numpy(H[order_by_task(H, m.C.astype(np.float32), m.C_defect, N * cam.variance(m.xbar))[:M]])
+
+
+def _best_count(train: Tiles, candidates, seed: int, chi2_scores) -> int:
+    """The count with the best mean AUROC of `chi2_scores(model, held_out_x, M)`, leaving one TRAINING fabric out in turn.
+
+    The prior and the task order are fitted on the other fabrics only, and the count is judged on the left-out one.
+    A tie goes to the smaller count, which needs a slower mirror.
+    """
     fabrics = [f for f in np.unique(train.fabric) if ((train.fabric == f) & (train.y == 1)).any()]
     if len(np.unique(train.fabric)) < 2 or not fabrics:
         raise ValueError("needs at least two training fabrics, one of them with defects")
@@ -107,9 +117,29 @@ def select_pattern_count(train: Tiles, phi: float, candidates=COUNTS, detector=N
         held = train[train.fabric == f]
         x = torch.from_numpy(held.x.reshape(len(held), -1))
         for i, M in enumerate(candidates):
-            rows = task_rows(m, phi, M, detector, web)
-            s = optics.SinglePixel(phi, rows, **detector.sensor_args(M, web))
-            post = bayes.StagePosterior(m.C, m.mu, rows, s.variance(m.xbar), (M,))
-            y = s.measure(x, torch.Generator().manual_seed(seed))
-            scores[i, j] = auroc(held.y, post.chi2(y, 0).numpy())
+            scores[i, j] = auroc(held.y, chi2_scores(m, x, M))
     return int(candidates[int(np.argmax(scores.mean(1)))])
+
+
+def select_pattern_count(train: Tiles, phi: float, candidates=COUNTS, detector=None, web=None, seed: int = 0) -> int:
+    """The single pixel's pattern count at this light level, judged by the non-learned chi2 detector on training fabrics."""
+    from . import detectors, optics
+    detector, web = detector or detectors.COUNTING, web or detectors.Web()
+
+    def chi2(m, x, M):
+        rows = task_rows(m, phi, M, detector, web)
+        s = optics.SinglePixel(phi, rows, **detector.sensor_args(M, web))
+        post = bayes.StagePosterior(m.C, m.mu, rows, s.variance(m.xbar), (M,))
+        return post.chi2(s.measure(x, torch.Generator().manual_seed(seed)), 0).numpy()
+    return _best_count(train, candidates, seed, chi2)
+
+
+def select_camera_feature_count(train: Tiles, phi: float, read_noise: float, light: str, candidates=COUNTS, seed: int = 0) -> int:
+    """The same choice for a camera's number of task-ordered features: the same candidates, folds and statistic."""
+    from . import optics
+    def chi2(m, x, M):
+        rows = camera_task_rows(m, phi, M, read_noise, light)
+        cam = optics.LineScan(phi, read_noise, light, int(round(m.C.shape[0] ** 0.5)))
+        post = bayes.StagePosterior(m.C, m.mu, rows, m.C.shape[0] * cam.variance(m.xbar), (M,))
+        return post.chi2(cam.measure(x, torch.Generator().manual_seed(seed)) @ rows.T, 0).numpy()
+    return _best_count(train, candidates, seed, chi2)
