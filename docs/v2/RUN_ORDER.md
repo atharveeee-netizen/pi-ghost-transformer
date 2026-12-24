@@ -32,10 +32,10 @@ owner the result of the gate in plain words, with intervals and with what failed
 
 ## A. Before the lab (can be done now, on any machine)
 
-**A1. Calibration share.** The per-image decision rule needs at least 19 calibration images per part at 5% limits, and AITEX
-gives about 37 to 42 per held-out group with the current share of 20%. Two options: (a) keep `cal_fraction: 0.2` in the
-configs and report the unit counts, or (b) raise it to about 0.4. Recommendation: (b), because with (a) the rule will refer
-almost everything. Either way, decide before G1: changing it later changes what the tuning saw.
+**A1. Calibration share. Done (24 Dec 2026): `cal_fraction` is 0.4 in every config.** The per-image decision rule needs at
+least 19 calibration images per part at 5% limits. With 20% AITEX gave 37 to 42 images per held-out group (12 to 14 per part,
+too few); with 40% it gives 75 to 84 (25 to 28 per part). The cost is that the network trains on 60% of the outside images
+instead of 80%. Do not change it after G1 starts: that would change what the tuning saw.
 
 **A2. Data.**
 - RAW-FABRID: <https://data.mendeley.com/datasets/db6g85xsyg/1> (CC BY 4.0) into `data/raw_fabrid/`.

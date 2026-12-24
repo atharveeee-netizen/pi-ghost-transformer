@@ -23,7 +23,7 @@ settings:
   lam: 0.0
   amp: true                                   # mixed precision for the network only
   max_normal: 1200                    # defect-free test tiles kept; every defective tile is kept
-  cal_fraction: 0.2                           # share of the non-test images held back to calibrate the decision rule
+  cal_fraction: 0.4                           # share of the non-test images held back to calibrate the decision rule (0.4: see PROTOCOL.md)
   untrained: []
   ckpt_every: 500
   log_every: 100

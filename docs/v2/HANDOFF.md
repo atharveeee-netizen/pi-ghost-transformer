@@ -189,7 +189,8 @@ photoelectrons for `cam2_flood`. Check which is meant before quoting either.
 1. Camera statistic: the camera now gets its own task-ordered features (`FeatureCameraFront`). Closed in the build phase.
 2. Pattern order: now per light level. Closed.
 3. Calibration unit: the rule is now calibrated and reported per source image as well as per tile. Closed in code; the number
-   of calibration images per held-out group is small (about 37 to 42 with a 20% share), see [PROTOCOL.md](PROTOCOL.md).
+   of calibration images per held-out group is small, so the share was raised from 20% to 40% (75 to 84 images), see
+   [PROTOCOL.md](PROTOCOL.md).
 4. Hardware and scale: GPU support, resume, config files and a multi-seed bootstrap now exist.
 5. Built since: automatic pattern count, detector presets, RAW-FABRID and Lusitano loaders, five baselines (chi2 statistic,
    sequential test, PatchCore, raw-count network, pattern-token transformer), robustness operators, table and figure scripts,
