@@ -1,0 +1,10 @@
+# Copy to configs/v2/frozen.yaml when the tuning (G1) is done, fill in the numbers it chose, commit, and tag v2-frozen
+# after G2. G2 to G6 read their "frozen" settings from here. Nothing in this file is a result: the numbers below
+# only show the shape of the file.
+width: 16
+steps: 3000
+lr: 0.001
+patterns:               # pattern count per light level, chosen on the AITEX training fabrics; used by G6
+  1000.0: 32
+  10000.0: 32
+  100000.0: 32

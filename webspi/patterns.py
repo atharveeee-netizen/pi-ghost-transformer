@@ -89,6 +89,23 @@ def task_rows(m: FabricModel, phi: float, M: int, detector=None, web=None) -> to
     return torch.from_numpy(H[order[:M]])
 
 
+ORDERS = ("task", "variance", "random")
+
+
+def ordered_rows(m: FabricModel, phi: float, M: int, order: str = "task", detector=None, web=None, seed: int = 0) -> torch.Tensor:
+    """The first M patterns in the named order: task (the default), fabric variance, or random (open pattern first)."""
+    if order == "task":
+        return task_rows(m, phi, M, detector, web)
+    H = hadamard_matrix(m.C.shape[0])
+    if order == "variance":
+        o = order_by_fabric_variance(H, m.C.astype(np.float32))
+    elif order == "random":
+        o = np.r_[0, 1 + np.random.default_rng(seed).permutation(len(H) - 1)]
+    else:
+        raise ValueError(f"order must be one of {ORDERS}")
+    return torch.from_numpy(H[o[:M]])
+
+
 def camera_task_rows(m: FabricModel, phi: float, M: int, read_noise: float, light: str) -> torch.Tensor:
     """The camera's own first M features in task order, as (M, N) rows of +-1.
 

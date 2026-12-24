@@ -1,0 +1,11 @@
+# Operator levels for scripts/v2/robustness.py. These are our choices, not measurements of a real machine.
+# scroll_px:     rows by which the pattern scroll and the web disagree over one tile (the old study used 1, 2, 4)
+# defocus_waves: Noll-4 defocus in waves; 0.0 is the diffraction-limited kernel, the reference for the others
+# light_drift:   true light = (1 + d) times the assumed light
+# dark_counts:   extra counts per bucket read
+# dead_time_s:   dead time of the photon counter, seconds
+scroll_px: [1, 2, 4]
+defocus_waves: [0.0, 0.5, 1.0, 2.0]
+light_drift: [-0.2, -0.1, 0.1, 0.2]
+dark_counts: [10, 100, 1000]
+dead_time_s: [1.0e-9, 5.0e-9, 2.0e-8]

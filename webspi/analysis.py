@@ -18,7 +18,10 @@ def macro(y, s, fabric):
 
 
 def boot(y, fabric, image, scores, B=1000, seed=0):
-    """Bootstrap whole images inside fabric x has-defect strata. scores: name -> (n,)."""
+    """Bootstrap whole images inside fabric x has-defect strata. scores: name -> (n,) or (seeds, n).
+
+    With several seeds the metric is averaged over the seeds inside each resample, so one interval covers both
+    the choice of images and the training seed."""
     rng = np.random.default_rng(seed)
     st = {}
     for g in np.unique(image):
@@ -28,7 +31,7 @@ def boot(y, fabric, image, scores, B=1000, seed=0):
     for _ in range(B):
         idx = np.concatenate([v[j] for v in st.values() for j in rng.integers(0, len(v), len(v))])
         for k, s in scores.items():
-            out[k].append(macro(y[idx], s[idx], fabric[idx]))
+            out[k].append(np.mean([macro(y[idx], row[idx], fabric[idx]) for row in np.atleast_2d(s)]))
     return {k: np.array(v) for k, v in out.items()}
 
 

@@ -1,0 +1,41 @@
+name: G6
+description: "confirmation on RAW-FABRID and Lusitano: scored once, with the frozen settings"
+data:
+  # RAW-FABRID: "TBD" until scripts/v2/check_data.py has shown how the images group into fabrics. Write the fabric
+  # code(s) to hold out, or "images:0.3" (30% of the images, fixed split) if the metadata names no fabric. Then the
+  # result is "new images", not "new fabric", and every table must say so.
+  raw_fabrid:
+    root: data/raw_fabrid
+    kw: {side: 64, down: 2, min_defect_px: 8.0, group_col: null}
+    holds: ["TBD"]
+  # Lusitano: the loader's groups are "train" (defect-free) and "test". The caps below are our choices, so that the
+  # tiles fit in memory: 500 of the 6,000 training images (16 tiles each) and 100 + 100 test images (all their tiles).
+  lusitano:
+    root: data/lusitano
+    kw: {side: 64, down: 2, train_images: 500, test_images: 100, tiles_per_train_image: 16, seed: 0}
+    holds: ["test"]
+settings:
+  sensor: spi
+  ablation: null
+  detector: counting
+  web: {pixel_m: 0.0005, speed_m_s: 1.0}     # 0.5 mm pixels, fabric at 1 m/s: a 64-row tile passes in 32 ms
+  phis: [1000, 10000, 100000]                 # one network serves all three light levels
+  read_noise: 250.0                           # electrons rms of the SWIR line-scan camera
+  patterns: frozen
+  candidates: [8, 16, 32, 64, 128]
+  order: task
+  width: frozen                              # width, steps, lr and the pattern counts: from configs/v2/frozen.yaml
+  residual: false
+  steps: frozen
+  lr: frozen
+  batch: 256
+  lam: 0.0
+  amp: true                                   # mixed precision for the network only
+  max_normal: 1000000000                    # defect-free test tiles kept; every defective tile is kept
+  cal_fraction: 0.2                           # share of the non-test images held back to calibrate the decision rule
+  untrained: [sequential, patchcore]
+  ckpt_every: 500
+  log_every: 100
+axes:
+  seed: [0, 1, 2, 3, 4]
+  sensor: [spi, cam_flood, cam_line, clean, raw_counts, pattern_tokens]

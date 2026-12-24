@@ -129,8 +129,9 @@ class Sampler:
     defects and drawn ones in equal parts (all drawn if the training fabrics have no labelled defect).
     """
 
-    def __init__(self, tiles: Tiles, batch: int):
-        self.tiles, self.h = tiles, batch // 2
+    def __init__(self, tiles: Tiles, batch: int, match: bool = True):
+        self.tiles, self.h, self.match = tiles, batch // 2, match          # match=False is the "no fabric match" ablation
+        self.any_neg = np.flatnonzero(tiles.y == 0)
         self.neg = {f: np.flatnonzero((tiles.y == 0) & (tiles.fabric == f)) for f in np.unique(tiles.fabric)}
         self.pos = {f: np.flatnonzero((tiles.y == 1) & (tiles.fabric == f)) for f in self.neg}
         self.codes, self.sick = list(self.neg), [f for f in self.pos if len(self.pos[f])]
@@ -142,15 +143,15 @@ class Sampler:
         fr, fd = rng.choice(self.sick, nr) if nr else [], rng.choice(self.codes, h - nr)
         r = [t.x[rng.choice(self.pos[f])] for f in fr]
         d = [synth_defect(t.x[rng.choice(self.neg[f])], rng) for f in fd]
-        a = [t.x[rng.choice(self.neg[f])] for f in [*fr, *fd]]          # same fabrics as the defects
+        a = [t.x[rng.choice(self.neg[f])] if self.match else t.x[rng.choice(self.any_neg)] for f in [*fr, *fd]]
         return augment(np.stack([*a, *r, *d]), rng).copy(), torch.cat([torch.zeros(h), torch.ones(h)])
 
 
 class StageHead:
     """The main model: StageNet and the way it reads a front end. Other heads (baselines) have the same two members."""
 
-    def __init__(self, tex: float, lam: float = 0.0):
-        self.net, self.tex, self.lam = StageNet(), tex, lam
+    def __init__(self, tex: float, lam: float = 0.0, **net):
+        self.net, self.tex, self.lam = StageNet(**net), tex, lam
 
     def logits(self, f, obs, k, x, amp):
         """(logit, extra loss). x is only needed for the optional image-correction loss."""
@@ -197,13 +198,15 @@ def _resume(path, cfg, net, opt, sched, rng, gen) -> int:
 
 
 def train(fronts, tiles: Tiles, tex: float | None, steps=700, batch=32, lr=2e-3, lam=0.0, seed=0, device="cpu", amp=False,
-          log_every=0, log_path=None, ckpt=None, ckpt_every=0, head=None):
+          log_every=0, log_path=None, ckpt=None, ckpt_every=0, head=None, net_kw=None, match=True):
     """One network for all fronts in the list (e.g. several photon levels) and all their stages.
 
     Batches come from Sampler. lam > 0 also trains the image correction; inspection alone does not need it.
     head: another model to train with the same loop and sampling (a baseline); it must build its own weights
     from its own seed and offer .net and .logits(front, obs, k, x, amp). The default is StageHead(tex, lam),
     which is the only user of `tex` (texture std); a head that brings its own scaling may be given tex=None.
+    net_kw: options of the default StageNet (width, residual, use_chi2, use_std). match=False draws the normal
+    half of every batch from any fabric, not from the fabric of its defective partner (an ablation).
 
     The number of steps is fixed and the weights of the last step are returned. `tiles` are training
     tiles; no test data reaches this function, so no epoch can be chosen by a test score.
@@ -214,14 +217,18 @@ def train(fronts, tiles: Tiles, tex: float | None, steps=700, batch=32, lr=2e-3,
     plus n - k after a restart.
     """
     dev, cfg = torch.device(device), dict(steps=steps, batch=batch, lr=lr, lam=lam, seed=seed)
+    if net_kw:                                      # only when set, so older checkpoints keep their meaning
+        cfg["net"] = dict(net_kw)
+    if not match:
+        cfg["match"] = False
     rng = np.random.default_rng(seed); torch.manual_seed(seed)
     gen = generator(dev, seed + 1)
-    head = head or StageHead(tex, lam)             # builds StageNet here, after the seed, as it always did
+    head = head or StageHead(tex, lam, **(net_kw or {}))        # builds StageNet here, after the seed, as it always did
     net = head.net.to(dev)
     opt = torch.optim.AdamW(net.parameters(), lr=lr, weight_decay=1e-2)
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, lr, total_steps=steps, pct_start=0.1)
     start = _resume(ckpt, cfg, net, opt, sched, rng, gen) if ckpt and os.path.exists(ckpt) else 0
-    sampler, t0 = Sampler(tiles, batch), time.time()
+    sampler, t0 = Sampler(tiles, batch, match), time.time()
     for it in range(start, steps):
         x, y = sampler.draw(rng)
         x, y = torch.from_numpy(x).flatten(1).to(dev), y.to(dev)

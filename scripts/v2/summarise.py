@@ -1,4 +1,7 @@
-"""Turn the saved scores of run_lofo.py into every number the paper reports.
+"""Turn the saved scores of run_lofo.py (the older, one-seed runs in results/v2) into the numbers of summary.json.
+
+For several seeds and the runs of scripts/v2/train.py use make_tables.py instead: it averages the metric over seeds
+inside every resample of whole images (webspi.analysis.boot) and pairs every comparison on the same test tiles.
 
     python scripts/v2/summarise.py --dir results/v2 --out results/v2/summary.json
 """

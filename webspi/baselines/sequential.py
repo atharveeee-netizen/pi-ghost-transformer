@@ -36,8 +36,10 @@ class SequentialTest:
         return self
 
     def _get(self, front):
-        if not isinstance(front, engine.SpiFront):
+        base = getattr(front, "base", front)            # a robustness wrapper shares the model of the front it wraps
+        if not isinstance(base, engine.SpiFront):
             raise TypeError("the sequential test reads single-pixel measurements")
+        front = base
         if front not in self._factors:
             W = front.post.rows.double().cpu().numpy()
             C, Cd = self.model.C.astype(np.float64), self.model.C_defect.astype(np.float64)
