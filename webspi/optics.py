@@ -21,7 +21,8 @@ from dataclasses import dataclass
 
 import numpy as np
 import torch
-from scipy.linalg import hadamard
+
+from .patterns import hadamard_matrix, order_by_fabric_variance, order_by_task  # noqa: F401  (old import names)
 
 Q_E = 1.602176634e-19
 
@@ -107,26 +108,6 @@ class SinglePixel:
             b = b + self.bucket_noise * torch.randn(b.shape, generator=gen, device=x.device)
         y = (a - b) / self.dose
         return (y, a, b) if return_arms else y
-
-
-def hadamard_matrix(n: int) -> np.ndarray:
-    """Separable 2-D Walsh-Hadamard rows for a sqrt(n) x sqrt(n) tile, entries +-1."""
-    return hadamard(n).astype(np.float32)
-
-
-def order_by_fabric_variance(H: np.ndarray, C: np.ndarray) -> np.ndarray:
-    """Row order: the all-open pattern first, then largest variance over normal fabric."""
-    v = np.einsum("ij,ij->i", H @ C, H)
-    o = np.argsort(-v)
-    return np.r_[0, o[o != 0]]
-
-
-def order_by_task(H: np.ndarray, C_normal: np.ndarray, C_defect: np.ndarray, noise_var: float) -> np.ndarray:
-    """Row order by single-pattern defect contrast: defect variance / (fabric variance + noise)."""
-    vn = np.einsum("ij,ij->i", H @ C_normal, H)
-    vd = np.einsum("ij,ij->i", H @ C_defect, H)
-    o = np.argsort(-(vd / (vn + noise_var)))
-    return np.r_[0, o[o != 0]]
 
 
 def drifted_rows(rows: torch.Tensor, side: int, total_shift_px: float) -> torch.Tensor:

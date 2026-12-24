@@ -67,5 +67,5 @@ def stage_info(std: torch.Tensor, tex: float, frac: float, chi2: torch.Tensor) -
     from falling below it when light is too scarce for any visible feature.
     """
     B = len(chi2)
-    a = torch.tensor([[float(std.mean()) / tex, frac]]).expand(B, 2)
+    a = torch.tensor([[float(std.mean()) / tex, frac]], device=chi2.device).expand(B, 2)
     return torch.cat([a, 4 * torch.log(chi2.clamp(min=1e-3))[:, None]], 1)

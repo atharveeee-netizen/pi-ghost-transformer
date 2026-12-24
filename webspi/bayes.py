@@ -33,13 +33,17 @@ def fabric_prior(tiles: np.ndarray, ridge: float = 1e-6):
 
 
 class StagePosterior:
-    """Posterior mean, std and whitened residual for each stage k (first M_k patterns)."""
+    """Posterior mean, std and whitened residual for each stage k (first M_k patterns).
 
-    def __init__(self, C: np.ndarray, mu: float, rows: torch.Tensor, noise_var: float, stages):
-        W = rows.double().numpy()
+    The factors are built once in float64 on the CPU (a Cholesky factor of a nearly singular matrix is the
+    one place float32 fails) and applied in float32 on `device`.
+    """
+
+    def __init__(self, C: np.ndarray, mu: float, rows: torch.Tensor, noise_var: float, stages, device="cpu"):
+        W = rows.double().cpu().numpy()
         self.mu, self.stages = mu, tuple(stages)
         self.G, self.std, self.L = [], [], []
-        self.rows = rows
+        self.rows = rows.to(device)
         for m in self.stages:
             Wk = W[:m]
             CW = C @ Wk.T
@@ -48,10 +52,10 @@ class StagePosterior:
             cf = cho_factor(K, lower=True)
             G = cho_solve(cf, CW.T).T
             var = np.clip(np.diag(C) - np.einsum("ij,ij->i", G, CW), 0, None)
-            self.G.append(torch.from_numpy(G.astype(np.float32)))
-            self.std.append(torch.from_numpy(np.sqrt(var).astype(np.float32)))
+            self.G.append(torch.from_numpy(G.astype(np.float32)).to(device))
+            self.std.append(torch.from_numpy(np.sqrt(var).astype(np.float32)).to(device))
             Li = np.linalg.inv(np.tril(cf[0]))
-            self.L.append(torch.from_numpy(Li.astype(np.float32)))
+            self.L.append(torch.from_numpy(Li.astype(np.float32)).to(device))
 
     def innovation(self, y: torch.Tensor, k: int) -> torch.Tensor:
         m = self.stages[k]
@@ -74,15 +78,16 @@ class StagePosterior:
 class CameraPosterior:
     """The same Gaussian prior applied to a camera image, so priors never favour one sensor."""
 
-    def __init__(self, C: np.ndarray, mu: float, noise_var: float, eig=None):
+    def __init__(self, C: np.ndarray, mu: float, noise_var: float, eig=None, device="cpu"):
         lam, V = eig if eig is not None else np.linalg.eigh(C)
         g = np.clip(lam, 0, None) / (np.clip(lam, 0, None) + noise_var)
         self.mu = mu
-        self.w = torch.from_numpy((1.0 / (np.clip(lam, 0, None) + noise_var)).astype(np.float32))
-        self.V = torch.from_numpy(V.astype(np.float32))
-        self.g = torch.from_numpy(g.astype(np.float32))
+        to = lambda a: torch.from_numpy(a.astype(np.float32)).to(device)
+        self.w = to(1.0 / (np.clip(lam, 0, None) + noise_var))
+        self.V = to(V)
+        self.g = to(g)
         var = np.einsum("ij,j,ij->i", V, np.clip(lam, 0, None) * (1 - g), V)
-        self.std = torch.from_numpy(np.sqrt(np.clip(var, 0, None)).astype(np.float32))
+        self.std = to(np.sqrt(np.clip(var, 0, None)))
 
     def mean(self, z: torch.Tensor) -> torch.Tensor:
         return self.mu + (((z - self.mu) @ self.V) * self.g) @ self.V.T

@@ -57,7 +57,7 @@ def main():
         eig = np.linalg.eigh(C)
         fronts = [engine.CameraFront(f, C, mu, xbar, a.read_noise, a.sensor[4:], eig) for f in phis]
     print(f"{a.hold} {a.sensor} setup {time.time() - t0:.0f}s, train {len(train)} tiles", flush=True)
-    net = engine.train(fronts, train, tex, a.steps, a.batch, lam=a.lam, seed=a.seed, log=True)
+    net = engine.train(fronts, train, tex, a.steps, a.batch, lam=a.lam, seed=a.seed, log_every=200)
 
     calN, calD = cal.x[cal.y == 0], cal[cal.y == 1]
     pick = rng.permutation(len(calN))
